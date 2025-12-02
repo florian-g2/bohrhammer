@@ -1,0 +1,16 @@
+[package]
+name = "ashmaize-custom"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+cryptoxide = "~0.5.1"
+blake2b_simd = "1.0.3"
+blake2b_simd_custom = { path = "../blake2b-custom", package = "blake2b-custom" }
+arrayvec = "0.7.6"
+
+[dev-dependencies]
+ashmaize-git = { git = "https://github.com/input-output-hk/ce-ashmaize", package = "ashmaize" }
+hex = "0.4.3"
+rand = "0.9.2"
